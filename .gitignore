@@ -1,0 +1,6 @@
+.env
+runtime/
+data/
+logs/
+node_modules/
+*.log
